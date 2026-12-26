@@ -2,4 +2,4 @@
 
 240 إشارة متحركة في 16 قسماً، مع اكتب بالإشارة ولوحة الحروف والدروس والتحديات. يعمل بدون نت.
 
-[تحميل التطبيق](https://github.com/azezo8695-create/sign-language-sudanese/releases/download/v2.5/sign-language-sudan.apk) — 19.48MB
+[تحميل التطبيق](https://github.com/azezo8695-create/sign-language-sudanese/releases/download/v2.6/sign-language-sudan.apk) — 17.22MB
